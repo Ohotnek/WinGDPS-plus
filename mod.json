@@ -1,0 +1,28 @@
+{
+  "geode": "v1.8.0",
+  "gd": {
+    "android": "2.2.144"
+  },
+  "id": "wingdps.plus",
+  "name": "WinGDPS Plus",
+  "version": "v1.0.0",
+  "developer": "WinGDPS",
+  "description": "Adds WinGDPS custom difficulty filter controls to the level search screen.",
+  "links": {
+    "source": "https://t.me/wingdps"
+  },
+  "resources": {
+    "sprites": [
+      "*.png",
+      "icons/*.png"
+    ],
+    "files": [
+      "difficulty_catalog.json"
+    ]
+  },
+  "tags": [
+    "gdps",
+    "interface",
+    "enhancement"
+  ]
+}

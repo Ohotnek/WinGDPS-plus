@@ -1,0 +1,3 @@
+WinGDPS Plus source project prepared for the WinGDPS project.
+The user-provided texture atlases are included only as user-supplied reference assets.
+Do not redistribute those atlases separately unless you have the necessary rights.
