@@ -1,0 +1,106 @@
+{
+  "main_difficulties": [
+    {
+      "name": "Auto",
+      "stars": 1
+    },
+    {
+      "name": "Free",
+      "stars": 2
+    },
+    {
+      "name": "Easy",
+      "stars": 3
+    },
+    {
+      "name": "Normal",
+      "stars": 4
+    },
+    {
+      "name": "Medium",
+      "stars": 5
+    },
+    {
+      "name": "Hard",
+      "stars": 6
+    },
+    {
+      "name": "Badly",
+      "stars": 7
+    },
+    {
+      "name": "Harder",
+      "stars": 8
+    },
+    {
+      "name": "Insane",
+      "stars": 9
+    },
+    {
+      "name": "Extreme",
+      "stars": 10
+    },
+    {
+      "name": "Easy Demon",
+      "stars": 11
+    },
+    {
+      "name": "Normal Demon",
+      "stars": 12
+    },
+    {
+      "name": "Medium Demon",
+      "stars": 13
+    },
+    {
+      "name": "Hard Demon",
+      "stars": 14
+    },
+    {
+      "name": "Harder Demon",
+      "stars": 15
+    },
+    {
+      "name": "Insane Demon",
+      "stars": 16
+    },
+    {
+      "name": "Extreme Demon",
+      "stars": 17
+    },
+    {
+      "name": "Horrible Demon",
+      "stars": 18
+    },
+    {
+      "name": "Evil Demon",
+      "stars": 19
+    },
+    {
+      "name": "Ultimate Demon",
+      "stars": 20
+    }
+  ],
+  "challenge": [
+    {
+      "name": "Easy Challenge",
+      "stars": 3,
+      "is_na": true
+    },
+    {
+      "name": "Hard Challenge",
+      "stars": 9,
+      "is_na": true
+    },
+    {
+      "name": "Extreme Challenge",
+      "stars": 15,
+      "is_na": true
+    }
+  ],
+  "memory": {
+    "adds_stars": 2,
+    "can_combine_with_challenge": false,
+    "description": "Memory modifier can be combined with most main difficulties."
+  }
+}
