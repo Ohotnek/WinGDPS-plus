@@ -1,1 +1,875 @@
-
+{
+  "source": "GJ_GameSheet03-hd.png",
+  "note": "Demon sprites extracted by per-icon alpha components. Face and bottom sprites use individual tight crop boxes.",
+  "demon": [
+    {
+      "file": "atlas_demon_01.png",
+      "component_box": [
+        2,
+        2067,
+        100,
+        2157
+      ],
+      "merged_brain_box": [
+        38,
+        2050,
+        64,
+        2071
+      ],
+      "crop_box": [
+        0,
+        2048,
+        102,
+        2159
+      ],
+      "size": [
+        102,
+        111
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        100,
+        109
+      ]
+    },
+    {
+      "file": "atlas_demon_02.png",
+      "component_box": [
+        114,
+        2050,
+        210,
+        2145
+      ],
+      "merged_brain_box": null,
+      "crop_box": [
+        112,
+        2048,
+        212,
+        2147
+      ],
+      "size": [
+        100,
+        99
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        98,
+        97
+      ]
+    },
+    {
+      "file": "atlas_demon_03.png",
+      "component_box": [
+        224,
+        2051,
+        322,
+        2141
+      ],
+      "merged_brain_box": null,
+      "crop_box": [
+        222,
+        2049,
+        324,
+        2143
+      ],
+      "size": [
+        102,
+        94
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        100,
+        92
+      ]
+    },
+    {
+      "file": "atlas_demon_04.png",
+      "component_box": [
+        328,
+        2067,
+        414,
+        2138
+      ],
+      "merged_brain_box": [
+        358,
+        2050,
+        384,
+        2071
+      ],
+      "crop_box": [
+        326,
+        2048,
+        416,
+        2140
+      ],
+      "size": [
+        90,
+        92
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        88,
+        90
+      ]
+    },
+    {
+      "file": "atlas_demon_05.png",
+      "component_box": [
+        427,
+        2068,
+        508,
+        2135
+      ],
+      "merged_brain_box": [
+        455,
+        2050,
+        481,
+        2071
+      ],
+      "crop_box": [
+        425,
+        2048,
+        510,
+        2137
+      ],
+      "size": [
+        85,
+        89
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        83,
+        87
+      ]
+    },
+    {
+      "file": "atlas_demon_06.png",
+      "component_box": [
+        527,
+        2067,
+        590,
+        2133
+      ],
+      "merged_brain_box": [
+        546,
+        2050,
+        572,
+        2071
+      ],
+      "crop_box": [
+        525,
+        2048,
+        592,
+        2135
+      ],
+      "size": [
+        67,
+        87
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        65,
+        85
+      ]
+    },
+    {
+      "file": "atlas_demon_07.png",
+      "component_box": [
+        603,
+        2050,
+        673,
+        2131
+      ],
+      "merged_brain_box": null,
+      "crop_box": [
+        601,
+        2048,
+        675,
+        2133
+      ],
+      "size": [
+        74,
+        85
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        72,
+        83
+      ]
+    },
+    {
+      "file": "atlas_demon_08.png",
+      "component_box": [
+        678,
+        2050,
+        752,
+        2131
+      ],
+      "merged_brain_box": null,
+      "crop_box": [
+        676,
+        2048,
+        754,
+        2133
+      ],
+      "size": [
+        78,
+        85
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        76,
+        83
+      ]
+    },
+    {
+      "file": "atlas_demon_09.png",
+      "component_box": [
+        758,
+        2050,
+        825,
+        2129
+      ],
+      "merged_brain_box": null,
+      "crop_box": [
+        756,
+        2048,
+        827,
+        2131
+      ],
+      "size": [
+        71,
+        83
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        69,
+        81
+      ]
+    },
+    {
+      "file": "atlas_demon_10.png",
+      "component_box": [
+        839,
+        2050,
+        908,
+        2129
+      ],
+      "merged_brain_box": null,
+      "crop_box": [
+        837,
+        2048,
+        910,
+        2131
+      ],
+      "size": [
+        73,
+        83
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        71,
+        81
+      ]
+    },
+    {
+      "file": "atlas_demon_11.png",
+      "component_box": [
+        932,
+        2051,
+        1028,
+        2129
+      ],
+      "merged_brain_box": null,
+      "crop_box": [
+        930,
+        2049,
+        1030,
+        2131
+      ],
+      "size": [
+        100,
+        82
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        98,
+        80
+      ]
+    },
+    {
+      "file": "atlas_demon_12.png",
+      "component_box": [
+        1055,
+        2050,
+        1115,
+        2127
+      ],
+      "merged_brain_box": null,
+      "crop_box": [
+        1053,
+        2048,
+        1117,
+        2129
+      ],
+      "size": [
+        64,
+        81
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        62,
+        79
+      ]
+    },
+    {
+      "file": "atlas_demon_13.png",
+      "component_box": [
+        1135,
+        2051,
+        1237,
+        2125
+      ],
+      "merged_brain_box": null,
+      "crop_box": [
+        1133,
+        2049,
+        1239,
+        2127
+      ],
+      "size": [
+        106,
+        78
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        104,
+        76
+      ]
+    },
+    {
+      "file": "atlas_demon_14.png",
+      "component_box": [
+        1248,
+        2051,
+        1334,
+        2122
+      ],
+      "merged_brain_box": null,
+      "crop_box": [
+        1246,
+        2049,
+        1336,
+        2124
+      ],
+      "size": [
+        90,
+        75
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        88,
+        73
+      ]
+    },
+    {
+      "file": "atlas_demon_15.png",
+      "component_box": [
+        1347,
+        2052,
+        1428,
+        2119
+      ],
+      "merged_brain_box": null,
+      "crop_box": [
+        1345,
+        2050,
+        1430,
+        2121
+      ],
+      "size": [
+        85,
+        71
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        83,
+        69
+      ]
+    },
+    {
+      "file": "atlas_demon_16.png",
+      "component_box": [
+        1447,
+        2051,
+        1510,
+        2117
+      ],
+      "merged_brain_box": null,
+      "crop_box": [
+        1445,
+        2049,
+        1512,
+        2119
+      ],
+      "size": [
+        67,
+        70
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        65,
+        68
+      ]
+    },
+    {
+      "file": "atlas_demon_17.png",
+      "component_box": [
+        1523,
+        2051,
+        1593,
+        2115
+      ],
+      "merged_brain_box": null,
+      "crop_box": [
+        1521,
+        2049,
+        1595,
+        2117
+      ],
+      "size": [
+        74,
+        68
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        72,
+        66
+      ]
+    },
+    {
+      "file": "atlas_demon_18.png",
+      "component_box": [
+        1598,
+        2051,
+        1672,
+        2115
+      ],
+      "merged_brain_box": null,
+      "crop_box": [
+        1596,
+        2049,
+        1674,
+        2117
+      ],
+      "size": [
+        78,
+        68
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        76,
+        66
+      ]
+    },
+    {
+      "file": "atlas_demon_19.png",
+      "component_box": [
+        1678,
+        2052,
+        1745,
+        2113
+      ],
+      "merged_brain_box": null,
+      "crop_box": [
+        1676,
+        2050,
+        1747,
+        2115
+      ],
+      "size": [
+        71,
+        65
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        69,
+        63
+      ]
+    },
+    {
+      "file": "atlas_demon_20.png",
+      "component_box": [
+        1759,
+        2052,
+        1828,
+        2113
+      ],
+      "merged_brain_box": null,
+      "crop_box": [
+        1757,
+        2050,
+        1830,
+        2115
+      ],
+      "size": [
+        73,
+        65
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        71,
+        63
+      ]
+    },
+    {
+      "file": "atlas_demon_21.png",
+      "component_box": [
+        1853,
+        2051,
+        1913,
+        2111
+      ],
+      "merged_brain_box": null,
+      "crop_box": [
+        1851,
+        2049,
+        1915,
+        2113
+      ],
+      "size": [
+        64,
+        64
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        62,
+        62
+      ]
+    }
+  ],
+  "face": [
+    {
+      "file": "atlas_face_01.png",
+      "atlas_box": [
+        1954,
+        2051,
+        2014,
+        2111
+      ],
+      "size": [
+        62,
+        62
+      ]
+    },
+    {
+      "file": "atlas_face_02.png",
+      "atlas_box": [
+        28,
+        2209,
+        88,
+        2269
+      ],
+      "size": [
+        62,
+        62
+      ]
+    },
+    {
+      "file": "atlas_face_03.png",
+      "atlas_box": [
+        116,
+        2208,
+        179,
+        2288
+      ],
+      "size": [
+        65,
+        82
+      ]
+    },
+    {
+      "file": "atlas_face_04.png",
+      "atlas_box": [
+        182,
+        2208,
+        242,
+        2287
+      ],
+      "size": [
+        62,
+        81
+      ]
+    },
+    {
+      "file": "atlas_face_05.png",
+      "atlas_box": [
+        256,
+        2208,
+        317,
+        2287
+      ],
+      "size": [
+        63,
+        81
+      ]
+    },
+    {
+      "file": "atlas_face_06.png",
+      "atlas_box": [
+        346,
+        2208,
+        406,
+        2285
+      ],
+      "size": [
+        62,
+        79
+      ]
+    },
+    {
+      "file": "atlas_face_07.png",
+      "atlas_box": [
+        422,
+        2208,
+        482,
+        2286
+      ],
+      "size": [
+        62,
+        80
+      ]
+    },
+    {
+      "file": "atlas_face_08.png",
+      "atlas_box": [
+        489,
+        2208,
+        549,
+        2285
+      ],
+      "size": [
+        62,
+        79
+      ]
+    },
+    {
+      "file": "atlas_face_09.png",
+      "atlas_box": [
+        566,
+        2208,
+        627,
+        2286
+      ],
+      "size": [
+        63,
+        80
+      ]
+    },
+    {
+      "file": "atlas_face_10.png",
+      "atlas_box": [
+        648,
+        2208,
+        709,
+        2287
+      ],
+      "size": [
+        63,
+        81
+      ]
+    },
+    {
+      "file": "atlas_face_11.png",
+      "atlas_box": [
+        738,
+        2208,
+        798,
+        2285
+      ],
+      "size": [
+        62,
+        79
+      ]
+    },
+    {
+      "file": "atlas_face_12.png",
+      "atlas_box": [
+        818,
+        2210,
+        899,
+        2277
+      ],
+      "size": [
+        83,
+        69
+      ]
+    },
+    {
+      "file": "atlas_face_13.png",
+      "atlas_box": [
+        903,
+        2209,
+        973,
+        2273
+      ],
+      "size": [
+        72,
+        66
+      ]
+    },
+    {
+      "file": "atlas_face_14.png",
+      "atlas_box": [
+        976,
+        2209,
+        1050,
+        2273
+      ],
+      "size": [
+        76,
+        66
+      ]
+    },
+    {
+      "file": "atlas_face_15.png",
+      "atlas_box": [
+        1052,
+        2210,
+        1112,
+        2271
+      ],
+      "size": [
+        62,
+        63
+      ]
+    },
+    {
+      "file": "atlas_face_16.png",
+      "atlas_box": [
+        1116,
+        2210,
+        1183,
+        2271
+      ],
+      "size": [
+        69,
+        63
+      ]
+    },
+    {
+      "file": "atlas_face_17.png",
+      "atlas_box": [
+        1189,
+        2210,
+        1258,
+        2271
+      ],
+      "size": [
+        71,
+        63
+      ]
+    },
+    {
+      "file": "atlas_face_18.png",
+      "atlas_box": [
+        1262,
+        2210,
+        1322,
+        2271
+      ],
+      "size": [
+        62,
+        63
+      ]
+    },
+    {
+      "file": "atlas_face_19.png",
+      "atlas_box": [
+        1336,
+        2210,
+        1397,
+        2271
+      ],
+      "size": [
+        63,
+        63
+      ]
+    },
+    {
+      "file": "atlas_face_20.png",
+      "atlas_box": [
+        1412,
+        2209,
+        1472,
+        2270
+      ],
+      "size": [
+        62,
+        63
+      ]
+    },
+    {
+      "file": "atlas_face_21.png",
+      "atlas_box": [
+        1484,
+        2209,
+        1545,
+        2270
+      ],
+      "size": [
+        63,
+        63
+      ]
+    }
+  ],
+  "bottom": [
+    {
+      "file": "atlas_bottom_01.png",
+      "atlas_box": [
+        1861,
+        2209,
+        1921,
+        2269
+      ],
+      "size": [
+        62,
+        62
+      ]
+    },
+    {
+      "file": "atlas_bottom_02.png",
+      "atlas_box": [
+        1946,
+        2209,
+        2006,
+        2269
+      ],
+      "size": [
+        62,
+        62
+      ]
+    }
+  ]
+}
