@@ -143,7 +143,7 @@ class $modify(WinGDPSLevelSearchLayer, LevelSearchLayer) {
         log::info("WinGDPS Plus: memory filter = {}", g_state.memory ? "on" : "off");
     }
 
-    GJSearchObject* getSearchObject(SearchType type, std::string* query) {
+    GJSearchObject* getSearchObject(SearchType type, gd::string query) {
         auto result = LevelSearchLayer::getSearchObject(type, query);
         if (!result)
             return nullptr;
@@ -155,7 +155,7 @@ class $modify(WinGDPSLevelSearchLayer, LevelSearchLayer) {
         }
 
         if (g_state.demon > 0) {
-            result->m_demonFilter = g_state.demon;
+            result->m_demonFilter = static_cast<decltype(result->m_demonFilter)>(g_state.demon);
         }
 
         // Challenge levels are represented by N/A in the supplied WinGDPS spec.
