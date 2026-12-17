@@ -30,7 +30,7 @@ jobs:
         run: |
           if [ -d build ]; then
             cmake --build build -- -k 0 > build_full.log 2>&1 || true
-            grep -E -B3 -A8 "error:|FAILED:" build_full.log | head -150 > build_errors.txt || true
+            grep -E -A6 "error:" build_full.log | cut -c1-300 | head -120 > build_errors.txt || true
             if [ ! -s build_errors.txt ]; then tail -60 build_full.log > build_errors.txt; fi
           else
             echo "build folder not found" > build_errors.txt
