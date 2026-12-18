@@ -1,10 +1,42 @@
 #include <Geode/Geode.hpp>
+#include <Geode/modify/LevelCell.hpp>
+#include <Geode/modify/LevelInfoLayer.hpp>
 #include <Geode/modify/LevelSearchLayer.hpp>
 
 #include <string>
 
+#include "Difficulty.hpp"
+
 using namespace geode::prelude;
 
+// ---------------------------------------------------------------------------
+// 1) Custom difficulty icons in level lists, profile lists and the level page
+// ---------------------------------------------------------------------------
+
+class $modify(WinGDPSLevelCell, LevelCell) {
+    void loadFromLevel(GJGameLevel* level) {
+        LevelCell::loadFromLevel(level);
+        wdps::applyTree(this, level);
+    }
+};
+
+class $modify(WinGDPSLevelInfoLayer, LevelInfoLayer) {
+    bool init(GJGameLevel* level, bool challenge) {
+        if (!LevelInfoLayer::init(level, challenge))
+            return false;
+        wdps::applyTree(this, level);
+        return true;
+    }
+
+    void levelDownloadFinished(GJGameLevel* level) {
+        LevelInfoLayer::levelDownloadFinished(level);
+        wdps::applyTree(this, level ? level : m_level);
+    }
+};
+
+// ---------------------------------------------------------------------------
+// 2) Experimental search filter buttons (off by default, see settings)
+// ---------------------------------------------------------------------------
 namespace {
     // This is a local UI state. The server-side meaning of custom filters must
     // match the WinGDPS backend; see docs/PROTOCOL_NOTES_RU.md.
@@ -54,6 +86,8 @@ class $modify(WinGDPSLevelSearchLayer, LevelSearchLayer) {
     bool init(int type) {
         if (!LevelSearchLayer::init(type))
             return false;
+        if (!Mod::get()->getSettingValue<bool>("search-filters"))
+            return true;
 
         auto winSize = CCDirector::sharedDirector()->getWinSize();
         auto menu = CCMenu::create();
@@ -147,6 +181,8 @@ class $modify(WinGDPSLevelSearchLayer, LevelSearchLayer) {
         auto result = LevelSearchLayer::getSearchObject(type, query);
         if (!result)
             return nullptr;
+        if (!Mod::get()->getSettingValue<bool>("search-filters"))
+            return result;
 
         // Known Geometry Dash search-object fields. The target GDPS must accept
         // values 11..20 and demon filter IDs 1..10 for the custom categories.
@@ -176,5 +212,5 @@ class $modify(WinGDPSLevelSearchLayer, LevelSearchLayer) {
 };
 
 $on_mod(Loaded) {
-    log::info("WinGDPS Plus 1.0.0 loaded. Target: GDPS 2.2.144 / Geode 1.8.0 / Android arm64.");
+    log::info("WinGDPS Plus 1.1.0 loaded: custom difficulty icons are {}.", Mod::get()->getSettingValue<bool>("enable-icons") ? "on" : "off");
 }
