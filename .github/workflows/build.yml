@@ -43,6 +43,26 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
           cat build_errors.txt
 
+      - name: Collect Geode headers (for the developer)
+        if: always()
+        run: |
+          mkdir -p bindings_excerpt
+          B=build/bindings/bindings/Geode/binding
+          for n in GJDifficultySprite GJGameLevel LevelSearchLayer DemonFilterSelectLayer RateStarsLayer RateDemonLayer SetLevelPopup GJSearchObject LevelBrowserLayer DailyLevelNode LevelInfoLayer LevelCell GameLevelManager LevelPage EndLevelLayer GJLevelList LevelListCell ProfilePage LevelTools; do
+            if [ -f "$B/$n.hpp" ]; then cp "$B/$n.hpp" bindings_excerpt/; else echo "no $n" >> bindings_excerpt/missing.txt; fi
+          done
+          find build -name 'Enums.hpp' -path '*Geode*' -exec cp {} bindings_excerpt/Enums.hpp \; -quit || true
+          ls -la bindings_excerpt > bindings_excerpt/_list.txt || true
+
+      - name: Upload Geode headers
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: geode-headers
+          path: bindings_excerpt
+          if-no-files-found: ignore
+          retention-days: 14
+
       - name: Upload .geode package
         uses: actions/upload-artifact@v4
         with:
