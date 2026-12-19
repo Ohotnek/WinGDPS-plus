@@ -1,4 +1,5 @@
 #include <Geode/Geode.hpp>
+#include <Geode/modify/GJDifficultySprite.hpp>
 #include <Geode/modify/LevelCell.hpp>
 #include <Geode/modify/LevelInfoLayer.hpp>
 #include <Geode/modify/LevelSearchLayer.hpp>
@@ -12,6 +13,33 @@ using namespace geode::prelude;
 // ---------------------------------------------------------------------------
 // 1) Custom difficulty icons in level lists, profile lists and the level page
 // ---------------------------------------------------------------------------
+
+// Works everywhere the game builds a difficulty face from a level
+// (lists, level page, daily/weekly, level lists ...).
+class $modify(WinGDPSDifficultySprite, GJDifficultySprite) {
+    struct Fields {
+        bool m_has = false;
+        wdps::Resolved m_res;
+    };
+
+    void updateFeatureStateFromLevel(GJGameLevel* level) {
+        GJDifficultySprite::updateFeatureStateFromLevel(level);
+        if (auto res = wdps::resolveLevel(level)) {
+            m_fields->m_has = true;
+            m_fields->m_res = *res;
+            wdps::applyResolved(this, *res);
+        } else {
+            m_fields->m_has = false;
+        }
+    }
+
+    // the game redraws the face later (e.g. after the download): keep our icon
+    void updateDifficultyFrame(int difficulty, GJDifficultyName name) {
+        GJDifficultySprite::updateDifficultyFrame(difficulty, name);
+        if (m_fields->m_has && Mod::get()->getSettingValue<bool>("enable-icons"))
+            wdps::applyResolved(this, m_fields->m_res);
+    }
+};
 
 class $modify(WinGDPSLevelCell, LevelCell) {
     void loadFromLevel(GJGameLevel* level) {
