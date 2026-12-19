@@ -6,14 +6,14 @@
   "id": "wingdps.plus",
   "name": "WinGDPS Plus",
   "version": "v1.1.0",
-  "developer": "Ohotnek",
+  "developer": "WinGDPS",
   "description": "Custom WinGDPS difficulties: new difficulty faces (Free, Medium, Badly, Extreme, Normal/Harder/Horrible/Evil/Ultimate Demon, Challenges, Memory) in level lists and on the level page.",
   "links": {
     "source": "https://t.me/wingdps"
   },
   "resources": {
     "sprites": [
-      "dif_atlas.png"
+      "resources/dif_atlas.png"
     ]
   },
   "settings": {
