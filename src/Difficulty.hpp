@@ -51,8 +51,17 @@ inline std::optional<Resolved> resolveLevel(GJGameLevel* level) {
 
     std::string name = level->m_levelName;
     int stars = intValue(level->m_stars);
-    bool isNA = static_cast<int>(level->getAverageDifficulty()) == 0;
+    // "N/A" face: not auto, not demon and the stored difficulty is NA (-1) or 0
+    bool isNA = !level->m_autoLevel && intValue(level->m_demon) == 0 &&
+                static_cast<int>(level->m_difficulty) <= 0;
     return resolve(stars, isNA, name, mod->getSettingValue<bool>("memory-by-name"));
+}
+
+// plain difficulty by star count (used by the rate panel preview)
+inline std::optional<Resolved> resolveStars(int stars) {
+    if (!Mod::get()->getSettingValue<bool>("enable-icons")) return std::nullopt;
+    if (stars < 1 || stars > 20) return std::nullopt;
+    return resolve(stars, false, "", false);
 }
 
 inline void applyResolved(GJDifficultySprite* spr, Resolved const& res) {
