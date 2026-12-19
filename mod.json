@@ -5,9 +5,9 @@
   },
   "id": "wingdps.plus",
   "name": "WinGDPS Plus",
-  "version": "v1.1.0",
-  "developer": "WinGDPS",
-  "description": "Custom WinGDPS difficulties: new difficulty faces (Free, Medium, Badly, Extreme, Normal/Harder/Horrible/Evil/Ultimate Demon, Challenges, Memory) in level lists and on the level page.",
+  "version": "v1.2.0",
+  "developer": "Ohotnek",
+  "description": "Custom WinGDPS difficulties (Free, Medium, Badly, Extreme, Normal/Harder/Horrible/Evil/Ultimate Demon, Challenges, Memory): icons with captions in lists and on the level page, and a difficulty filter in the search screen.",
   "links": {
     "source": "https://t.me/wingdps"
   },
@@ -21,19 +21,37 @@
       "type": "bool",
       "default": true,
       "name": "WinGDPS difficulty icons",
-      "description": "Replace the difficulty face by the WinGDPS custom icon (chosen by the level stars 1-20)."
+      "description": "Replace the difficulty face by the WinGDPS custom icon. The icon is chosen by the level stars and by the face the stock game draws (custom difficulty = nearest lower stock face; Memory = +2 stars; Challenge = N/A face with 3, 9 or 15 stars)."
+    },
+    "captions": {
+      "type": "bool",
+      "default": true,
+      "name": "Captions on the level page",
+      "description": "Show the difficulty name under the icon on the level page."
+    },
+    "captions-lists": {
+      "type": "bool",
+      "default": false,
+      "name": "Captions in level lists",
+      "description": "Also show a small caption under the icon in level lists. It can overlap the stars line, so it is off by default."
+    },
+    "custom-filter": {
+      "type": "bool",
+      "default": true,
+      "name": "Difficulty filter",
+      "description": "Adds a WinGDPS button to the search screen: choose custom difficulties, Challenges and Memory. Restart the game after changing it."
+    },
+    "filter-narrow-query": {
+      "type": "bool",
+      "default": true,
+      "name": "Narrow the server query",
+      "description": "Ask the server only for the stock difficulties that contain the chosen faces (fewer pages to scroll). Turn off if a filtered search returns nothing."
     },
     "memory-by-name": {
       "type": "bool",
-      "default": true,
-      "name": "Memory by level name",
-      "description": "Show the Memory face (with a brain) when the level name contains 'memory', 'мемори', '[M]' or '(M)'. Memory adds +2 stars."
-    },
-    "search-filters": {
-      "type": "bool",
       "default": false,
-      "name": "Experimental search buttons",
-      "description": "Adds Stars / Demon / Challenge / Memory buttons to the search screen. The server must support them, so it is off by default. Restart the game after changing it."
+      "name": "Memory by level name",
+      "description": "Extra hint: also treat a level as Memory when its name contains 'memory', 'мемори', '[M]' or '(M)'. Normally Memory is detected automatically by the stars."
     }
   },
   "tags": [
