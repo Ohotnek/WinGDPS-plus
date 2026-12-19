@@ -3,6 +3,7 @@
 #include <Geode/modify/LevelCell.hpp>
 #include <Geode/modify/LevelInfoLayer.hpp>
 #include <Geode/modify/LevelSearchLayer.hpp>
+#include <Geode/modify/RateStarsLayer.hpp>
 
 #include <string>
 
@@ -59,6 +60,27 @@ class $modify(WinGDPSLevelInfoLayer, LevelInfoLayer) {
     void levelDownloadFinished(GJGameLevel* level) {
         LevelInfoLayer::levelDownloadFinished(level);
         wdps::applyTree(this, level ? level : m_level);
+    }
+};
+
+// Moderator rate panel: the preview face follows the chosen star count
+class $modify(WinGDPSRateStarsLayer, RateStarsLayer) {
+    void showCustomFace() {
+        if (!m_difficultySprite) return;
+        if (auto res = wdps::resolveStars(m_starsRate))
+            wdps::applyResolved(m_difficultySprite, *res);
+    }
+
+    bool init(int levelID, bool platformer, bool moderator) {
+        if (!RateStarsLayer::init(levelID, platformer, moderator))
+            return false;
+        this->showCustomFace();
+        return true;
+    }
+
+    void selectRating(CCObject* sender) {
+        RateStarsLayer::selectRating(sender);
+        this->showCustomFace();
     }
 };
 
